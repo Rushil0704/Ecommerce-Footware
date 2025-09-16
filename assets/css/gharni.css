@@ -1,0 +1,327 @@
+.sidebar .side-menu .head {
+  color: white;
+  background-color: rgb(1, 52, 125);
+}
+
+.header-style-1 .header-nav {
+  background: rgb(1, 52, 135);
+}
+
+.cnt-home .header-style-1 .header-nav .navbar .navbar-nav > li.active {
+  background: rgba(0, 0, 0, 0.289);
+}
+
+.cnt-home .header-style-1 .header-nav .navbar .navbar-nav > li > a:hover,
+.cnt-home .header-style-1 .header-nav .navbar .navbar-nav > li > a:focus {
+  background: rgba(0, 0, 0, 0.289);
+}
+
+.cnt-home
+  .header-style-1.header-style-2
+  .header-nav
+  .navbar
+  .navbar-nav
+  > li.active,
+.cnt-homepage
+  .header-style-1.header-style-2
+  .header-nav
+  .navbar
+  .navbar-nav
+  > li.active {
+  background: rgba(0, 0, 0, 0.289);
+}
+.image-shoes {
+  color: blue;
+}
+.image-shoes:hover {
+  color: rgb(0, 149, 255);
+}
+.sidebar .side-menu nav .nav > li > a {
+  color: black;
+}
+.sidebar .side-menu nav .nav > li > a:hover {
+  color: salmon;
+}
+
+.sidebar .side-menu nav .nav > li > a::after {
+  color: grey;
+}
+.info-box .info-box-heading.green {
+  color: blue;
+}
+.top-cart-row
+  .dropdown-cart
+  .lnk-cart
+  .items-cart-inner
+  .total-price-basket
+  .total-price {
+  color: blue;
+}
+.btn-primary:hover {
+  background-color: blue;
+}
+.homepage-container .product .product-info .product-price .price {
+  color: black;
+}
+.furniture-container .product .btn-primary:hover {
+  background-color: rgb(0, 174, 255);
+}
+.furniture-container .product .btn-primary {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.cart .action .add-cart-button .btn.btn-primary.icon {
+  background-color: rgb(0, 174, 255);
+}
+.footer .links-social .social-icons a:hover,
+.footer .links-social .social-icons a:focus,
+.footer .links-social .social-icons a.active {
+  background: rgb(0, 149, 255);
+  color: white;
+}
+.fa-inverse {
+  background-color: #888888;
+  border-radius: 50%;
+}
+.fa-inverse:hover {
+  background-color: rgb(0, 149, 255);
+  color: white;
+}
+.footer .links-social {
+  color: black;
+}
+.footer .module-heading {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.footer .contact-information .media .media-body a {
+  color: black;
+}
+.footer .contact-information .media .media-body a:hover {
+  color: black;
+}
+.top-bar .cnt-account ul > li a {
+  color: black;
+}
+.top-bar .cnt-account ul > li a:hover {
+  color: rgb(0, 149, 255);
+}
+.top-bar .cnt-block .list-inline > li > a {
+  color: black;
+}
+.top-bar .cnt-block .list-inline > li > a:hover {
+  color: rgb(0, 149, 255);
+}
+.top-cart-row .dropdown-cart .lnk-cart .items-cart-inner .basket-item-count {
+  background-color: blue;
+}
+.main-header .top-search-holder .search-area .search-button::after {
+  color: black;
+}
+.info-boxes .info-box .text {
+  color: black;
+  font-size: 17px;
+}
+.scroll-tabs .nav-tab-line li a {
+  color: black;
+}
+.scroll-tabs .nav-tab-line li a:hover {
+  color: rgb(0, 149, 255);
+}
+.scroll-tabs .nav-tab-line li.active a {
+  color: rgb(0, 149, 255);
+}
+.custom-carousel .owl-controls .owl-prev:hover,
+.custom-carousel .owl-controls .owl-next:hover {
+  background-color: rgb(0, 174, 255);
+}
+.product .cart .action ul li.add-cart-button .btn.btn-primary.icon {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.product .cart .action ul li.add-cart-button .btn.btn-primary.icon:hover {
+  background-color: rgb(0, 149, 255);
+}
+.list-unlysted .btn-group a > .btn-primary:hover {
+  background-color: rgb(0, 149, 255);
+}
+.list-unlysted .btn-group a > .btn-primary {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.search-result-container .category-product .product .cart .lnk a:hover {
+  background-color: rgb(0, 149, 255);
+}
+.product .cart .action ul li.add-cart-button .btn-primary:hover,
+.product .cart .action ul li.add-cart-button .btn-primary:focus {
+  background-color: rgb(0, 149, 255);
+}
+.product .product-info .product-price .price {
+  color: black;
+}
+
+/* Side bar */
+.sidebar .sidebar-module-container .sidebar-widget .widget-header {
+  color: white;
+  background-color: rgb(1, 52, 125);
+}
+.sidebar
+  .sidebar-module-container
+  .sidebar-widget
+  .sidebar-widget-body
+  .accordion
+  .accordion-group
+  .accordion-heading
+  .accordion-toggle.collapsed {
+  color: black;
+  font-weight: 400;
+}
+.category-carousel .item .caption .excerpt {
+  color: black;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+.product .product-info .name a {
+  color: #555;
+}
+.product .product-info .name a:hover {
+  color: #555;
+}
+.homepage-container .product .product-info .name a {
+  color: #555;
+}
+.homepage-container .product .product-info .name a:hover {
+  color: #555;
+}
+.scroll-tabs .more-info-tab {
+  margin-top: 10px;
+}
+.breadcrumb ul li a:hover {
+  color: rgb(0, 174, 255);
+}
+.breadcrumb ul li.active {
+  color: rgb(0, 174, 255);
+}
+/* Wish list change */
+.body-content .my-wishlist-page .my-wishlist table tbody .product-name a:hover {
+  color: rgb(0, 174, 255);
+}
+.fa-remove:before,
+.fa-close:before,
+.fa-times:before {
+  color: rgb(1, 52, 125);
+}
+.body-content .my-wishlist-page .my-wishlist table tbody .price {
+  color: black;
+}
+/* product details */
+
+/* product-title */
+.single-product .product-info .name {
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+}
+
+/* label of product details page */
+.single-product .product-info .stock-container .stock-box .label {
+  color: black;
+  font-weight: 500;
+}
+
+/* span value of product details */
+.single-product .product-info .stock-container .stock-box .value {
+  font-size: 14px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(1, 52, 135);
+}
+
+/* Product details main product price */
+.single-product .product-info .price-container .price-box .price {
+  color: black;
+}
+
+/* related product title */
+.product .product-info .name a {
+  font-weight: 500;
+  line-height: 1.7;
+}
+
+/* description bg of product details */
+.single-product .product-tabs .nav.nav-tabs.nav-tab-cell li.active a {
+  background: rgb(1, 52, 125);
+}
+.single-product .product-tabs .nav.nav-tabs.nav-tab-cell li.active a:after {
+  border-color: rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(0, 0, 0, 0)
+    rgb(1, 52, 125);
+}
+
+/* product-details icon hover */
+.single-product .product-info .product-social-link .social-icons ul li a:hover {
+  background-color: rgb(1, 52, 125);
+}
+
+/* my account's numer heading bg color */
+.checkout-box
+  .checkout-steps
+  .panel
+  .panel-heading
+  .unicase-checkout-title
+  > a:not(.collapsed)
+  span {
+  background-color: rgb(0, 174, 255);
+}
+
+/* your checkout progress of my account */
+.checkout-box .checkout-progress-sidebar .panel-body ul li a:hover {
+  color: rgb(0, 174, 255);
+}
+
+/* order-history product title */
+.shopping-cart
+  .shopping-cart-table
+  table
+  tbody
+  tr
+  .cart-product-name-info
+  h4
+  a:hover {
+  color: rgb(0, 149, 255);
+}
+
+/* track order color in order history */
+.track-order {
+  color: black;
+  font-weight: bold;
+}
+.track-order:hover {
+  color: blue;
+}
+/* on cart of header change hover of product title */
+.top-cart-row
+  .dropdown-cart
+  .dropdown-menu
+  .cart-item.product-summary
+  .name
+  a:hover {
+  color: rgb(1, 52, 125);
+}
+/* change price color */
+.top-cart-row .dropdown-cart .dropdown-menu .cart-item.product-summary .price,
+.top-cart-row .dropdown-cart .dropdown-menu .cart-total .price {
+  font-weight: 700;
+  color: black;
+}
+.single-product .upsell-product .product .product-info .name {
+  line-height: 1.7;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+.product {
+  margin-right: 4px;
+}
+
+.footer-category {
+  color: black;
+}
+.footer-category:hover {
+  color: blue;
+}
